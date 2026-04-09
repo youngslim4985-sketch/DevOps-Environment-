@@ -1,0 +1,5 @@
+{
+  "name": "DevOps Environment",
+  "description": "A production-ready DevOps dashboard for monitoring, CI/CD, and infrastructure management.",
+  "requestFramePermissions": []
+}
